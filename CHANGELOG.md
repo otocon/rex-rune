@@ -5,6 +5,7 @@
 ### Added
 
 - **Ask before closing (#216):** Settings → Interface → Closing offers Always (the default) and Never for panes, tabs, sessions and floating layers. The program-in-front option is deferred to #223. Thanks to @adrienlemasle for the original implementation.
+- **Number tabs:** Settings → Interface → Number tabs (`interface.tab_numbers`, default off) shows each tab's position, the number Go to tab takes, in toolbar and sidebar tabs.
 
 ### Fixed
 
